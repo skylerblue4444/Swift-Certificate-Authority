@@ -1,0 +1,1 @@
+# Swift-Certificate-Authority\n\n## Overview\nEnterprise-grade certificate authority implementation in Swift.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/Swift-Certificate-Authority.git\ncd Swift-Certificate-Authority\n# Build instructions depend on the language\n```\n

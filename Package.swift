@@ -1,0 +1,1 @@
+// swift-tools-version: 5.9\nimport PackageDescription\n\nlet package = Package(\n    name: "Swift-Certificate-Authority",\n    targets: [.executableTarget(name: "Swift-Certificate-Authority", path: "Sources")]\n)\n
